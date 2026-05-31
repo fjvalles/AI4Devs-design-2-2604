@@ -25,7 +25,7 @@ Este documento convierte el PRD de **LTI** (un ATS *AI-native* multi-tenant) en 
 - **13 User Stories** agrupadas en **5 épicas**, todas con la misma plantilla (narrativa `Como… quiero… para…`, descripción, criterios de aceptación en Gherkin `Given/When/Then`, checklist INVEST, prioridad y estimación).
 - Un **Backlog priorizado** con doble lente: **RICE** (puntuación numérica defendible) + **MoSCoW** (compromiso de release), reconciliados con dependencias y apuestas estratégicas.
 - Una sección de **experimentación con 4 estrategias de prompting** distintas para generar el backlog, con su salida real, una rúbrica de evaluación y la conclusión de cuál funcionó mejor y por qué (núcleo del ejercicio).
-- El desglose técnico de una US elegida (**US-08 — Scoring IA explicable**) en **7 tickets de trabajo** con el formato de 10 componentes de la lección.
+- El desglose técnico de una US elegida (**US-08 — Scoring IA explicable**) en **8 tickets de trabajo** (TCK-08.0 a TCK-08.7) con el formato de 10 componentes de la lección.
 - La **estimación de esfuerzo** con Fibonacci + Planning Poker, mapeo a tallas de camiseta, y una nota sobre recalibración por velocidad asistida por IA y proyección Monte Carlo.
 
 ---

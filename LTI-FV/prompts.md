@@ -7,7 +7,7 @@ El objetivo fue idéntico en los cuatro casos (*"generar el backlog priorizado d
 
 ### 1.A — Zero-shot ingenuo (línea base / control)
 
-```
+```text
 Genera un backlog de producto para un ATS llamado LTI con sus user stories
 priorizadas.
 ```
@@ -16,7 +16,7 @@ priorizadas.
 
 ### 1.B — Rol + contexto (PRD) + esquema de salida + MoSCoW
 
-```
+```text
 Actúa como un Product Owner senior con experiencia en ATS y metodologías ágiles.
 Te adjunto el PRD del producto LTI [adjuntar LTI-FV.md].
 
@@ -33,7 +33,7 @@ Devuélvelo como una tabla resumen + una ficha por historia.
 
 ### 1.C — Multi-paso / Chain-of-Thought (descomposición en 4 turnos)
 
-```
+```text
 # Turno 1
 A partir del PRD adjunto de LTI, extrae las ÉPICAS que agrupan sus funciones
 principales. Para cada épica: nombre, descripción y qué funciones/casos de uso
@@ -59,7 +59,7 @@ criterios de aceptación en Given/When/Then (happy + error + edge).
 
 ### 1.D — Few-shot + framework + autocrítica (critique-and-revise)
 
-```
+```text
 Te doy UNA user story de ejemplo perfectamente formateada para LTI [pegar la
 ficha completa de US-08 como plantilla de oro].
 
@@ -76,7 +76,7 @@ ficha completa de US-08 como plantilla de oro].
 
 ## 2. Prompt para los tickets de trabajo (US-08)
 
-```
+```text
 Toma la user story US-08 (Scoring IA explicable) y aterrízala técnicamente como
 en una reunión de planificación de sprint, usando el diseño de arquitectura del
 PRD (AI Service, Core API, Realtime, Postgres+pgvector, guardrails, eval harness).
@@ -93,7 +93,7 @@ Asegura que entre todos los tickets se satisfacen los 4 escenarios de la US.
 
 ## 3. Prompt para la estimación
 
-```
+```text
 Con los tickets de US-08 y las user stories del backlog, estima el esfuerzo:
 - Usa story points con escala Fibonacci y explica la técnica (Planning Poker).
 - Fija 2 anclas de calibración (una historia simple y una compleja).
